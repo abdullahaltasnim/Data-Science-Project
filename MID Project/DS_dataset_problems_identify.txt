@@ -1,0 +1,37 @@
+1. Id-84 ->pH ->Invalid
+-->pH is calculated between 0-14
+
+2. Id-666 ->pH -> Outlier 
+-->Soil pH usually ranges from 3.5 to 10,
+and the ideal range for most crops is 6.0–7.5
+
+/////3.Id-440 ->EC ->Noisy Value
+-->(.343 converted to 343.000)
+
+4.Id-554 ->EC ->Missing Value
+
+5.Id-11 ->P ->Invalid value
+-->5.58 to 5.5b
+
+6.Id-103 ->Zn ->Missing Value
+
+7.Id-286 ->Caco3 ->Outlier 
+--> Minimum Caco3 in soil-0%
+maximum Caco3 in soil 50% to 60%
+
+8.Id-168 ->Fe ->Outlier
+ 
+9.Id-755 ->O.M. ->Outlier
+
+10.Id-313 ->O.M. ->Invalid Value
+
+11.Id-91 ->Mg ->Missing Value 
+
+12.Id-316 ->K ->Outlier
+
+13.Id-707 ->K ->Outlier
+
+14.Id-179 ->Fe ->Missing Value
+
+
+15. ID-> 631 Mn missing value
